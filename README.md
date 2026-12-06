@@ -1,7 +1,7 @@
 ## 💫 About Me
 
 <p>
-As a <strong>dedicated college student</strong> currently pursuing a <strong>Master of Computer Applications (MCA)</strong>, I have a strong passion for full-stack development and a keen interest in mastering cutting-edge tools and technologies. My academic foundation reflects consistent growth, with an <strong>8.84 CGPI</strong> in the 5th semester.
+As a <strong>dedicated college student</strong> currently pursuing a <strong>Master of Computer Applications (MCA)</strong>, I have a strong passion for full-stack development and a keen interest in mastering cutting-edge tools and technologies. I completed my Bachelor of Computer Applications (BCA) with an <strong>8.88 CGPI</strong>.
 
 I am proficient in key technologies such as <strong>HTML</strong>, <strong>CSS</strong>, <strong>JavaScript</strong>, <strong>Flutter</strong>, <strong>Dart</strong>, and <strong>React</strong>. Additionally, I have valuable experience working with <strong>Python</strong>, <strong>C</strong>, and <strong>C++</strong>. With hands-on knowledge of <strong>Firebase</strong> and <strong>MySQL</strong>, I am committed to further honing my skills and contributing meaningfully to the software development field.
 
